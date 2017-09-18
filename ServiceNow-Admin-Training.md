@@ -14,6 +14,22 @@
 * J2EE App Server
 * Database (MYSQL/Oracle)
 
+#### Features & Key Benifits
+* Avilabilty
+* Scalabilty
+* Security
+
+##### Version of ServiceNow
+* Asprin
+* Berlin
+* Calberry
+* Dublin
+* Eureka
+* Fuji
+* Helsenki
+* Instanbul
+* Jakarta
+
 ### Tables & Columns
 ### Watch List
 ### Single  Tenant / Multi Tenant Enviorment
