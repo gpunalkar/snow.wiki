@@ -135,3 +135,18 @@ Department - Data
 * Transform Script
 * Choice List
 ##### Notes: Data should not be imported in extremely large chunks. 
+
+#### Systems Tables:
+* sys_user
+* cmn_department
+* cmn_location
+* sys_user_group
+* sys_user_grmember
+* core_company
+* sc_request
+* sc_req_item
+* sc_task
+* change_request
+* incident
+* problem
+* knowledge
