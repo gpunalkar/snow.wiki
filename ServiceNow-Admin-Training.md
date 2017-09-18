@@ -45,7 +45,27 @@
 
 ### Tables & Columns
 ### Watch List
-### Single  Tenant / Multi Tenant Enviorment
+
+### Single  Tenant / Multi Tenant Environment
+
+#### Tenancy, Backup, Recovery & Customer Support
+
+##### Backup
+* 7 Daily - Preserved for one week
+* 1 weekly - Preserved for one month
+* include data from all customer instance (Primary and secondary, Production and Non Production instances)
+* Entire DB server backed up every night
+
+#### Restoration
+* Restoration from backup is last resort especially in Production.
+* While restore, production is unavailable
+* For some customers, restoration can be longer and can take hours causing downtimes.
+
+##### Single Talent
+* One customer per instance
+##### Multi Tenant 
+* Multiple customers per instance
+
 ### Cloning of Instances
 ### Plugin
 
