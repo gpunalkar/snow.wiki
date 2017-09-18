@@ -1,3 +1,3 @@
 * LDAP Server
 * SSL Certificate
-* LoadBalancer
+* Load Balancer
