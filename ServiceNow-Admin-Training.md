@@ -70,6 +70,9 @@
 
 ### Cloning of Instances
 ### Plugin
+* Admins can active any published plugins.
+* System Destination >> Plugin
+* Plugins activated by default on newly
 
 ## Domain Separartion
 
