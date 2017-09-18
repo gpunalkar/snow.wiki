@@ -152,3 +152,16 @@ Department - Data
 * knowledge
 * sys_dictionary
 * sys_db_object
+
+### On-Boarding
+ 
+* domain
+* company
+* location
+* department
+* cost center
+* users
+* groups
+* group membership
+* user roles
+* SLA (contract_sla, task_sla)
