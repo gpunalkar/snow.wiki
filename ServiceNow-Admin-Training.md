@@ -87,12 +87,16 @@
 
 ### Data and Process Separation
 
-#### Data 
-* Bottom to Top
-#### Process
-* Top to Bottom
+#### Data Flow
+* Data - Bottom to Top
+* Process - Top to Bottom
+* Don't create or update the any data on global level. 
 
 ### Creation
+Customer A - Domain
+Company - 
+Department - Data
+
 ### Mapping of Companies in the domain
 
 ### Applications & Modules
