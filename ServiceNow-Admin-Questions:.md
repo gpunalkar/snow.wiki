@@ -16,3 +16,8 @@
 
 #### How to check the Statistics for server.
 stats.do
+
+### Data and Process Separation
+* Data - Bottom to Top
+* Process - Top to Bottom
+
