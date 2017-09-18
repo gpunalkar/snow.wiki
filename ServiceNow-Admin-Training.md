@@ -127,8 +127,14 @@ Department - Data
 * Mapping Assist
 * Transform
 * Coalesce - coalescing on a field (or set of table) means the field will be used as a unique key. If a match is found using the coalesce field, the existing record will be updated with the information being imported. if a match is not found, then a new record will be inserted into the database.
-* Choice List
+* Choice Actions
+  create - 
+  update - 
+  ignore - will ignore field 
+  reject - will delete the entire row
 * Transform Script
+* Choice List
+
 
 
 ##### Notes: Data should not be imported in extremely large chunks. 
