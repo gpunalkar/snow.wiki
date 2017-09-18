@@ -15,10 +15,23 @@
 * Database (MYSQL/Oracle)
 
 #### Features & Key Benifits
-* Avilabilty
-* Scalabilty
-* Security
-
+##### Avilabilty
+* Proven 99 % availability
+* Automatic updates
+ * geographically separator Disaster Recovery
+##### Scalabilty
+* Architectured for large enterpries
+* Proven Massive Scalability
+* dedicated database and Application set
+* Tightly integrated
+* Desinged from ground for web based transations
+##### Security
+* HTTPS / SSL / TLS
+* Role based security
+* Contextual Sercurity
+* Password, data encryption
+* Datacenter physical Sercurity
+* VPM tunneling
 ##### Version of ServiceNow
 * Asprin
 * Berlin
