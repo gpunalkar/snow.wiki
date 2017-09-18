@@ -174,5 +174,6 @@ Department - Data
 * Element - backed name 
 * Value - make
 * Label - Make
-* Dependent Value - subcategory
+* Dependent Value - Subcategory
 
+* Choice List is Process
