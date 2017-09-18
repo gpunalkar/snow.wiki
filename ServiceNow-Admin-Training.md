@@ -44,6 +44,7 @@
 * Jakarta
 
 ### Tables & Columns
+
 ### Watch List
 * Watch lists allows multiple users to subscribe to  notifications of a task. 
 * Administrators can configure email notifications for watch lists.
@@ -82,7 +83,7 @@
 * System Destination >> Plugin
 * Plugins activated by default on newly
 
-## Domain Separartion
+## Domain Separation
 * Domain separation is a way to separate data into logically defined domains.
 
 ### Data and Process Separation
@@ -105,4 +106,31 @@ Department - Data
 ##### Problem
 ##### Change
 ##### Service Catalog
+
+## Import Sets
+* Import Sets is a powerful tool used to import data from various data sources, and then map that data into ServiceNow tables.
+
+* The import Sets table acts as a staging area for records imported from a data source.
+
+* External data set: JDBC, HTTP/FTP, EXCEL, CSV, XML
+* Import set table
+* Trasform: 
+
+### Steps to load the data
+
+* Data Source
+* Load data - Create new, Use existing
+* Import Set Table (source table)
+* Transform Map
+* Target Table
+* Auto Mapping Fields
+* Mapping Assist
+* Transform
+* Coalesce - coalescing on a field (or set of table) means the field will be used as a unique key. If a match is found using the coalesce field, the existing record will be updated with the information being imported. if a match is not found, then a new record will be inserted into the database.
+* Choice List
+* Transform Script
+
+
+##### Notes: Data should not be imported in extremely large chunks. 
+
 
