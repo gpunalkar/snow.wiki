@@ -591,9 +591,26 @@ Configuration > servers > all and click add new
 #### 198. What is a UI action?
 * It's the method to out buttons, links, and context menu items on forms and lists, making the UI more interactive, customizable, and specific ton user activities
 
+#### 199. When creating a UI action in the form there is an order field ... What does that do?
+* It determines the order of when buttons get displayed
 
+#### 200. What is a business rule?
+It's JavaScript configured to run when a record is displayed, inserted, updated, deleted, or when a table is queried
 
+#### 201. T or F Like UI policies ... Business rules can monitor fields on a form
+* False
 
+#### 202. T or F most customizations of system behavior is done using UI policies
+* False, It's business rules
+
+#### 203. Where do business rules run?
+* On the server, but can be client-callable. If that setting is checked then you can use AJax on the client side
+
+#### 204. T or F - business rules are real time
+* false - they are not real time. They do not monitor fields on a form; they monitor records as they are inserted or updated
+
+#### 205. What should you consider before marking a business rule global?
+Business rules marked as running on table global are loaded and initialized at the beginning of each interaction between user and platform. This is a bad practice and will slow system response
 
 #### What is the stack for ServiceNow
 * J2EE Servevr
