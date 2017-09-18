@@ -150,3 +150,4 @@ Department - Data
 * incident
 * problem
 * knowledge
+* sys_dictionary
