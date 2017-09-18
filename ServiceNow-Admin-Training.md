@@ -70,7 +70,8 @@
 
 ### Cloning of Instances
 * Overwrite the entire content of one instance with other.
-
+* Users with admin role can place a request.
+* Request to be placed 48 hours in advance to start of cloning action by ServiceNow.  
 #### Process of Cloning
 * Prod
 * QA 
