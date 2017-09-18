@@ -69,6 +69,13 @@
 * Multiple customers per instance
 
 ### Cloning of Instances
+* Overwrite the entire content of one instance with other.
+
+#### Process of Cloning
+* Prod
+* QA 
+* DEV 
+
 ### Plugin
 * Admins can active any published plugins.
 * System Destination >> Plugin
