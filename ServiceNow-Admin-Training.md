@@ -133,7 +133,7 @@ Department - Data
   ignore - will ignore field 
   reject - will delete the entire row
 * Transform Script
-* Choice List
+
 ##### Notes: Data should not be imported in extremely large chunks. 
 
 #### Systems Tables:
@@ -165,3 +165,14 @@ Department - Data
 * group membership
 * user roles
 * SLA (contract_sla, task_sla)
+
+
+#### Choice List
+
+* Table Name - 
+* Language - en
+* Element - backed name 
+* Value - make
+* Label - Make
+* Dependent Value - subcategory
+
