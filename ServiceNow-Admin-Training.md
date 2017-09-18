@@ -74,3 +74,11 @@
 ### Data and Process Separation
 ### Creation
 ### Mapping of Companies in the domain
+
+### Applications & Modules
+#### 4 key Applications
+##### Incident
+##### Problem
+##### Change
+##### Service Catalog
+
