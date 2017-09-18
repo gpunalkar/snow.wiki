@@ -1,4 +1,4 @@
-#### What is the stack foe ServiceNow
+#### What is the stack for ServiceNow
 * J2EE Servevr
 * Linux
 * MySQL / Oracle
