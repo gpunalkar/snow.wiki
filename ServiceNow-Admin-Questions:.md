@@ -23,3 +23,6 @@ stats.do
 
 ### Choice List is 
 * Process
+
+### Assignment Rules
+* ServiceNow can automatically assign a task to a user or group based on pre-defined conditions by using Assignment Rules.
