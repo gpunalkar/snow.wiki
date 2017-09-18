@@ -151,3 +151,4 @@ Department - Data
 * problem
 * knowledge
 * sys_dictionary
+* sys_db_object
