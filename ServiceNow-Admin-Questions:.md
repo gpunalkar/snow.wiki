@@ -1,4 +1,4 @@
-1. The main UI is divided into what three sections?
+#### 1. The main UI is divided into what three sections?
 * Banner frame, application navigator and content frame
 
 #### What does the banner frame contain?
