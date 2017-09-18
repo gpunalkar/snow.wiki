@@ -610,7 +610,218 @@ It's JavaScript configured to run when a record is displayed, inserted, updated,
 * false - they are not real time. They do not monitor fields on a form; they monitor records as they are inserted or updated
 
 #### 205. What should you consider before marking a business rule global?
-Business rules marked as running on table global are loaded and initialized at the beginning of each interaction between user and platform. This is a bad practice and will slow system response
+* Business rules marked as running on table global are loaded and initialized at the beginning of each interaction between user and platform. This is a bad practice and will slow system response
+
+#### 206. What is a client script?
+* Client scripts are shipped to the client (the browser), and they run there instead of on the server. You can use JavaScript
+
+#### 207. What client script is supported?
+* OnLoad, onChange, onSubmit, onCellEdit
+
+#### 208. What do client request + server response =
+* Round Trip
+
+#### 209. T or F SN recommends to not use client script if you can use UI polices or access controls
+* True - security concern
+
+#### 210. How do client script execute?
+* OnCellEdit, onChange, OnLoad, onSubmit
+
+#### 211. Where would you create a UI policy?
+* Go to the form, right click on the form header and select personalize > UI policies
+
+#### 212. Where would you create a business rule?
+* Go to a form (e.g., incident form) and right click on the banner. Select personalize > business rules. There you'd set the name and a few other variables ... Add a script
+
+#### 213. What does CRUID stand for? CRUID operations on a table
+* Create, Read, Update, Delete
+
+#### 214. SN provides service levels of security for end users for what?
+* Application and module access; table and field access
+
+#### 215. What are applications and modules secured by?
+* Roles, e.g. Only a user that has the ITIL role can access the change management application
+
+#### 216. What happens if the role field in an application is left blank?
+* All SN users of that instance will see it.
+
+#### 217. What would happen if a user didn't have role access to an application and a module role field was left blank?
+* They wouldn't see it because it's nested under application
+
+#### 218. What is contextual security?
+* Through access controls ... Controls every level in the SN object hierarchy. You can control specific tables and fields.
+
+#### 219. T or F - users can not read, write, create, or delete data unless access controls are in place to explicitly allow those actions
+* True
+
+#### 220. Access to tables and fields are governed by
+* System property and access control
+
+#### 221. What is an access control?
+* It is a security rule defined and set at the row level and the column level, and it is executed when attempting to access any SN table
+
+#### 222. What is an Access Control List (ACL)?
+* It's a bunch of access controls for a table, i.e., show me all access controls for table
+
+#### 223. What are the two core components of an access control?
+* What is being secured (row or table) and the rights to it
+
+#### 224. ACLs are set a what level?
+* Row.level (access to then record) and column level (access to the field)
+
+#### 225. When you give access to a database row via ACL ... It is said that you're giving _____ access
+* Record
+
+#### 226. When you give access to a database column ... It is said that you're giving _____ access
+* Field
+
+#### 227. ACLs can be defined I. What three ways?
+* Conditional expressions (if this then), scripts and roles
+
+#### 228. T or F - when evaluating ACLs ... If the system finds two rules for incident.number (field) ... If either is true then access is allowed
+* True
+
+#### 229. T or F if a row level and a field level rule are in conflict, both rules must be met before an operation is allowed
+* True
+
+#### 230. What 3 security modules does an admin use?
+System properties > security; system security > access control; system security > high security settings
+
+#### 231. What type of security access does an admin need?
+ * security_admin ... It consolidates security settings to one streamlined interfaces and adds concept of elevated privilege
+
+#### 232. Where would you go to limit access to an application?
+* Pull it up in the application navigator, right click and click on edit application menu
+
+#### 233. T or F - make sure you're logged in as admin when creating an access control
+False - in order to create access control rules, you need to activate security_admin elevated privileges
+
+#### 234. - What is a SN event?
+* It is an indication to the ServiceNow processes that something notable has occurred, e.g., approving a request, workflow, etc.
+
+#### 235. How many events are in a baseline implementation?
+* 235
+
+#### 236. What are events caused by?
+* User action and scripts
+
+#### 237. What table are event definitions kept in?
+* sysevent_register
+
+#### 238. What is the event queue?
+* It's a table containing a record of every generated event
+
+#### 239. Where would you go to see if an admin impersonated another user?
+* To the event queue and look for impersonation in the name field
+
+#### 240. What's the most common way for generating an event?
+* Using business rules or workflow activities
+
+#### 241. What is a notification?
+* It's a tool for alerting user that events that concern them have occurred
+
+#### 242. T or F - like business rules ... Notifications can be created when a record is inserted or updated
+True
+
+#### 243. Notifications can use which methods to send notices?
+* Email, SMS, meeting invitation
+
+#### 244. What are the 5 things that have to be done for notifications to work?
+* Configure email, create events and business rules, create the email notification, configure subscription based notifications plugin, use inbound email actions to perform various actions
+
+#### 245. Where would you update a email notification?
+* System policy > email > notifications
+
+#### 246. What is dot walking?
+* It's a way a saying what db and field are you referencing, e.g., assigned_to.manager
+
+#### 247. What does a registry entry do?
+* A registry event is required in order to generate a notification for an event
+
+#### 248. Where you go to see if an email went out?
+* System logs > emails
+
+#### 249. What is an update set?
+* It's a group of customizations that can be packaged and moved from one instance to another; it's really a point I time XML snapshot of the record
+
+#### 250. How does an update set work?
+* It writes every change (to tracked tables) to the customer update (sys_update_xml). Use an update set to migrate your code
+
+#### 251. What is not captured in an update set?
+* Entered data is not captured; examples: modified CIs, data records, new data records, users and groups ... Schedules and scheduled jobs
+
+#### 252. What is captured in an update set?
+* Business rules, client scripts, fields, forms and form sections, reports, tables, views and workflows
+
+#### 253. What one area do you manually have to add to an update set?
+* Homepage
+
+#### 254. T or F - you cannot revert update set versions
+* False - you absolutely can roll back changes
+
+#### 255. What are best practices for rolling out update sets?
+Have a an, know what's being developed and make sure admins are aware; include many changes into one update
+
+### 256. T or F - update sets cannot be merged
+* False - they can be combined between users
+
+#### 257. What happens if two merged update sets are modifying the same object?
+* The newest one takes precedence
+
+#### 258. How does an admin get elevated privilege?
+* By clicking on the key in the top left corner
+
+#### 259. What can you do with a UI policy?
+* Set fields on a form from to visible or hidden; editable or read only; optional or mandatory
+
+#### 260. What does the attachment functionality in a kb article do?
+* It displays the contents of the attachment instead of the text in the form
+
+#### 261. How would you kick off a new update set?
+* Go to system update sets > local update sets and click new ... Make your changes ... Then go to local update sets and mark it complete
+
+#### 262. How would you import an update set?
+* Go to system update sets > update sources and point it to your instance ... Bring it over then go to retrieved update sets and commit update set
+
+#### 263. What are the three SN release types?
+* Feature release, patch release and hotfix
+
+#### 264. ServiceNow runs on what type of web server?
+* Apache Tomcat
+
+#### 265. T or F you cannot prevent upgrades to your instance
+* False - you can block an update by emailing SN ... You need to give them 5 business days
+
+#### 266. What two states are current releases available in?
+* General availability (GA) and controlled availability (CA)
+
+#### 267. What do hot fixes fix?
+* Problems with feature release
+
+#### 268. What does a patch release fix?
+* Combines hot fixes from last feature release and does other fixes.
+
+#### 269. What does a feature release fix?
+* It takes all hot fixes and patch fixes since the last feature release
+
+#### 270. How many days notice does SN send out for major upgrades, e.g., Dublin to Eureka?
+30 days
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #### What is the stack for ServiceNow
 * J2EE Servevr
@@ -618,15 +829,15 @@ Business rules marked as running on table global are loaded and initialized at t
 * MySQL / Oracle
 
 #### What is versions of ServiceNow
-* Asprin
+* Aspen 
 * Berlin
-* Calberry
+* Calgary
 * Dublin
 * Eureka
 * Fuji
 * Geneva
-* Helsenki
-* Instanbul
+* Helsinki
+* Istanbul
 * Jakarta
 
 #### How to check the Statistics for server.
