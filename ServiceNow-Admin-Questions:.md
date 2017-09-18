@@ -1,4 +1,6 @@
-#### What is the stack for ServiceNow
+1. #### The main UI is divided into what three sections
+
+##1. ## What is the stack for ServiceNow
 * J2EE Servevr
 * Linux
 * MySQL / Oracle
