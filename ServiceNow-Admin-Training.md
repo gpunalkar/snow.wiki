@@ -3,7 +3,7 @@
 ## Overview
 
 ### Introduction
-* 
+* Global Service Provider of ITSM. Founded in 2003 by Fred Luddy, former STO of Preregrine Systems and Remedy Corporation.
 
 ### Architecture
 ### Tables & Columns
