@@ -83,8 +83,15 @@
 * Plugins activated by default on newly
 
 ## Domain Separartion
+* Domain separation is a way to separate data into logically defined domains.
 
 ### Data and Process Separation
+
+#### Data 
+* Bottom to Top
+#### Process
+* Top to Bottom
+
 ### Creation
 ### Mapping of Companies in the domain
 
