@@ -13,3 +13,6 @@
 * Helsenki
 * Instanbul
 * Jakarta
+
+#### How to check the Statistics for server.
+stats.do
