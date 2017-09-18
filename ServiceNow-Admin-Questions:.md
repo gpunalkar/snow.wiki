@@ -517,6 +517,27 @@ Configuration > servers > all and click add new
 #### What are the three basic elements of a workflow?
 * Approval, notification and task
 
+#### What table does the service catalog workflow sit on
+* sc_request
+
+#### T or F: all workflows absolutely must have a beginning and end
+* True
+
+#### Where would you go to view an existing workflow?
+* Workflow > workflow editor
+
+#### What do you have to do to a workflow to edit it?
+* You need to check it out; this prevents errors
+
+#### What is a workflow activity?
+* It's the blocks that organize the individual actions the workflow performs as it runs.
+
+##### What are the major workflow activities?
+* Approvals, conditions, notifications, tasks, timers, utilities
+
+
+
+
 
 #### What is the stack for ServiceNow
 * J2EE Servevr
