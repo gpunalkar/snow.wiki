@@ -45,7 +45,9 @@
 
 ### Tables & Columns
 ### Watch List
-
+* Watch lists allows multiple users to subscribe to  notifications of a task. 
+* Administrators can configure email notifications for watch lists.
+* Users must have an e-mail address defined in their user record or enter an e-mail. 
 ### Single  Tenant / Multi Tenant Environment
 
 #### Tenancy, Backup, Recovery & Customer Support
