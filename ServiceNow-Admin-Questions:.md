@@ -10,6 +10,7 @@
 * Dublin
 * Eureka
 * Fuji
+* Geneva
 * Helsenki
 * Instanbul
 * Jakarta
