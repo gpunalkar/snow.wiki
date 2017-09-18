@@ -942,13 +942,12 @@ False - it's a special data set brought over using a different module
 #### 312. What type of users is CA releases recommended for?
 * Early adopters
 
-#### 
-#### What is the stack for ServiceNow
+#### 313. What is the stack for ServiceNow
 * J2EE Servevr
 * Linux
 * MySQL / Oracle
 
-#### What is versions of ServiceNow
+#### 314. What is versions of ServiceNow
 * Aspen 
 * Berlin
 * Calgary
@@ -960,17 +959,17 @@ False - it's a special data set brought over using a different module
 * Istanbul
 * Jakarta
 
-#### How to check the Statistics for server.
+#### 315. How to check the Statistics for server.
 stats.do
 
-#### Data and Process Separation
+#### 316. Data and Process Separation
 * Data - Bottom to Top
 * Process - Top to Bottom
 
-#### Choice List is 
+#### 317. Choice List is 
 * Process
 
-#### Assignment Rules
+#### 318 Assignment Rules
 * ServiceNow can automatically assign a task to a user or group based on pre-defined conditions by using Assignment Rules.
 * assigned_to
 * Assigned_group
