@@ -134,9 +134,4 @@ Department - Data
   reject - will delete the entire row
 * Transform Script
 * Choice List
-
-
-
 ##### Notes: Data should not be imported in extremely large chunks. 
-
-
