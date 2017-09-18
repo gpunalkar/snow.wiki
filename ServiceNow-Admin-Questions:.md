@@ -1,4 +1,4 @@
-#### The main UI is divided into what three sections?
+1. The main UI is divided into what three sections?
 * Banner frame, application navigator and content frame
 
 #### What does the banner frame contain?
@@ -534,6 +534,15 @@ Configuration > servers > all and click add new
 
 ##### What are the major workflow activities?
 * Approvals, conditions, notifications, tasks, timers, utilities
+
+#### Who does service catalog purchase approvals go to?
+* Whoever is listed as your manager in the user table
+
+What table are SLAs kept?
+
+
+
+
 
 
 
