@@ -499,7 +499,7 @@ Configuration > servers > all and click add new
 #### 167. Where would you create the rules for an order guide (e.g., dept = sales)?
 * Go to the order guide and click on the rule base tab
 
-### 168. What is a workflow?
+#### 168. What is a workflow?
 * It's a virtual representation of activities consisting of connected steps planned out in a sequential manner
 
 #### 169. What are workflows primarily used for?
@@ -807,22 +807,142 @@ Have a an, know what's being developed and make sure admins are aware; include m
 #### 270. How many days notice does SN send out for major upgrades, e.g., Dublin to Eureka?
 30 days
 
+#### 271. What gets skipped during a major upgrade?
+* Any record that has been altered from the base state. The upgrade app looks at the customer update table (e.g,, sys_update_xml)
 
+#### 272. Where are your SN customizations tracked?
+* Any record that has been updated is kept in the customer update table (e.g,, sys_update_xml)
 
+#### 273. Where can an admin go to look at every upgrade ever made to SN?
+System diagnostics > upgrade history
 
+#### 274. T or F - the upgrade history module helps an admin locate and resolve upgrade conflicts by reverting customizations to the base version if necessary
+* True
 
+#### 275. Where can an admin go to see what release is running on an instance?
+* System diagnostics > stats > stats
 
+#### 276. Where would you look to confirm that your instance was upgraded?
+* System logs > events and find system.upgraded event
 
+#### 278. Where would you to add a notification that your system was upgraded?
+* Go to system policy > notifications and find the system upgraded event. Set it up to email whoever
 
+#### 279. What 4 things make up perceived performance of your SN instance?
+* Application server response, network latency, browser rendering and parading, and instance cache
 
+#### 278. In re: to performer issues ... What is application server response?
+* The time for the application server to process a request and render the resultant page
 
+#### 279. In re: to performer issues ... What is browser rendering and parsing?
+* The time for your browser to render the HTML and parse/execute JavaScript
 
+#### 280. In re: to performer issues ... What is instance cache?
+* The amount if system resources available for processing
 
+#### 281. Where would you look to see system performance?
+* Instance log vital statistics on every transaction @ system logs > transactions
 
+#### 282. How would find the max and average response for SQL, network and browser performance?
+* In the system log > transaction list ... Right click on the header and go to personalize > list calculations ... Select maximum and average value
 
+#### 282. What is the response time indicator?
+* It displays the processing time, including the total time, network latency and browser rendering and parsing
 
+#### 283. Where can you find the response time indicator?
+* In the right hand corner of forms and lists
 
+#### 284. What is a healthy total response time for Network, browser & server?
+* 3 seconds, on average
 
+#### 285. What is a healthy server response time?
+* 800ms on average
+
+#### 286. Where would you go to monitor your server?
+* You can type stats.do in your browser or go to system diagnostics > stats > stats
+
+#### 287. What key metrics should use to baseline and monitor your server?
+* Memory, response time & available semaphores
+
+#### 288. T or F - stats.do is showing you average memory use
+* False - it's a snapshot in time of what's happening
+
+#### 289. What's a good range to be in for server memory?
+* 10-60% ... You shouldn't be under 10% for an extended period
+
+#### 290. What is a semaphore?
+* Semaphores control the number of user transactions that can be run in parallel. It makes sure there aren't too many things running at once.
+
+##### 291. When is semaphore setup and what's that number based on?
+* Set at implementation and based on size and load
+
+#### 292. What are the social IT components?
+* chat, service desk chat, live feed/company feed
+
+#### 293. How would you remove a message from the social IT feed?
+* Go to social IT > feed administration > messages ... Select the message and mark it deleted in the state field
+
+#### 294. What is the application navigator search field called?
+* Navigator filter
+
+#### 295. T or F Every unique record in SN has a 16 character unique identifier
+* False - it's 32 character
+
+#### 296. What is the list mechanic?
+* It's a gear icon located in top left hand side every list. It allows you to add columns (via slush bucket) to the current list you are on
+
+##### 297. What does clicking on the submit button on a form for the first time do?
+* It updates the db fields and brings you back to a list
+
+#### 298. How do you get to the mobile version of your instance?
+* Go to yourinstance.service-now.com/$m.do
+
+#### 299. How do you get to the tablet version of your instance?
+* Go to yourinstance.service-now.com/$tablet.do
+
+#### 300. T or F - You cannot deactivate a plugin. Once it is on ... It's on
+* True
+
+#### 301. What's the user database?
+* sys_user
+
+#### 302. What are the three ways you can bring users into your SN instance?
+SSO, LDAP and manual import
+
+#### 303. What does the skills management plugin do?
+* Skills based routing within SN
+
+#### 304. How many tables are in SN out of the box?
+* 1294
+
+#### 305. What does the first field in a list do when you click on it, e.g., incident0010016?
+* Takes you to form for that record. If you click on other fields like user ... Then it will go to a different form like user
+
+#### 306. T or F LDAP data is brought over via an import set?
+False - it's a special data set brought over using a different module
+
+#### 307. What would happen if you pointed your browser to instance.service-now.com/incident.do
+* You'll go to a blank incident form
+
+#### Why shouldn't you use a global rule?
+ * Because it runs on every record and transaction. It's unnecessary overhead for your system.
+
+#### 308. How can you preview a workflow?
+* By checking it out. You don't have to publish it to test it
+
+#### 309. What is SN cloning?
+* It's a way to copy an entire instance to another instance, use case would be refreshing dev to be like prod
+
+#### 310. What db are all the customizations that you made kept?
+* sys_update_xml
+
+#### 311. How can you test a business rule that you made?
+* Check the server response. If it's more than 800ms then it's a problem
+
+#### 312. What type of users is CA releases recommended for?
+* Early adopters
+
+#### 
 #### What is the stack for ServiceNow
 * J2EE Servevr
 * Linux
