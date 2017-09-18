@@ -7,7 +7,7 @@
 #### What does the application navigator contain?
 * Provides links to all application menus and modules
 
-### What does the content frame contain?
+#### What does the content frame contain?
 * Displays info like lists, forms, home pages and wizards
 
 #### What's the name of the application navigator search box?
@@ -88,7 +88,7 @@ Above lists view; let's you narrow down search
 #### T or false: resetting the list layout globally will over ride personal preferences?
 * False; not out of the box. You can probably blow away a database record to do that
 
-### How do you edit a form?
+#### How do you edit a form?
 * Go to a form, right click and select personalize form
 
 #### What does the light red form field indicator mean?
@@ -112,7 +112,7 @@ Above lists view; let's you narrow down search
 #### What version of droid is supported?
 * Android 4.0
 
-### How do you get to the mobile and tablet version of sn?
+#### How do you get to the mobile and tablet version of sn?
 * Go to your instance and add the following to the end $m.do ... $tablet.do ... e.g., name.service-now.com/$m.do
 
 #### What functionality do you get from the mobile version of sn?
@@ -127,7 +127,7 @@ Above lists view; let's you narrow down search
 #### What is a user
 It's one record stored in the user [sys_user] table
 
-## ## What is the stack for ServiceNow
+#### What is the stack for ServiceNow
 * J2EE Servevr
 * Linux
 * MySQL / Oracle
@@ -147,14 +147,14 @@ It's one record stored in the user [sys_user] table
 #### How to check the Statistics for server.
 stats.do
 
-### Data and Process Separation
+#### Data and Process Separation
 * Data - Bottom to Top
 * Process - Top to Bottom
 
-### Choice List is 
+#### Choice List is 
 * Process
 
-### Assignment Rules
+#### Assignment Rules
 * ServiceNow can automatically assign a task to a user or group based on pre-defined conditions by using Assignment Rules.
 * assigned_to
 * Assigned_group
