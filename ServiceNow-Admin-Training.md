@@ -102,10 +102,10 @@ Department - Data
 
 ### Applications & Modules
 #### 4 key Applications
-##### Incident
-##### Problem
-##### Change
-##### Service Catalog
+* Incident
+* Problem
+* Change
+* Service Catalog
 
 ## Import Sets
 * Import Sets is a powerful tool used to import data from various data sources, and then map that data into ServiceNow tables.
