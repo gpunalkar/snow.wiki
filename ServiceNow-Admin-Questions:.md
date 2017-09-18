@@ -3,4 +3,13 @@
 * Linux
 * MySQL / Oracle
 
-#### What is verions of ServiceNow
+#### What is versions of ServiceNow
+* Asprin
+* Berlin
+* Calberry
+* Dublin
+* Eureka
+* Fuji
+* Helsenki
+* Instanbul
+* Jakarta
