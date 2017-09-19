@@ -208,3 +208,9 @@ Department - Data
 
 * Do not manually merge updates into an update set. Always use the Merge Update Sets Module. This tool compares duplicate files between update sets and selects the newest version.
  
+### Workflow
+* The Graphical Workflow engine automates multi-step processes. Each workflow has a sequence of activities. 
+
+* Defining Workflow Properties
+* Adding Workflow Activities
+* Publishing Workflow
