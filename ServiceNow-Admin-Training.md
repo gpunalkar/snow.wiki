@@ -187,7 +187,8 @@ Department - Data
 * maximum of more than 100 records. This maximum value helps to prevent conflicts and makes review the update set easier.
 * Ensure that all base system records have matching sys_id fileds. Some vase system records are created on an instance after provisioning and do not match between different instances, leading to problems with update sets. The best way to avoid this issue is to:
 
-** Provision production and sub-production instances.
-** clone production instance onto the sub-production instances.
+* Provision production and sub-production instances.
+* clone production instance onto the sub-production instances.
+
 
 
