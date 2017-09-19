@@ -177,3 +177,17 @@ Department - Data
 * Dependent Value - Subcategory
 
 * Choice List is Process
+
+## Update Set
+
+* An update set is a group of customization's that can be moved from one instance to another.  
+* only process will capture in update set
+* data is not capture in update set
+* both instance version & patch should be same
+* maximum of more than 100 records. This maximum value helps to prevent conflicts and makes review the update set easier.
+* Ensure that all base system records have matching sys_id fileds. Some vase system records are created on an instance after provisioning and do not match between different instances, leading to problems with update sets. The best way to avoid this issue is to:
+
+ * Provision production and sub-production instances.
+ * clone production instance onto the sub-production instances.
+
+
