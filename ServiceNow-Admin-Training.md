@@ -190,5 +190,13 @@ Department - Data
 * Provision production and sub-production instances.
 * clone production instance onto the sub-production instances.
 
+* identify a common path for update sets to move from instance to instance and maintain that model. never migrate the same update set from multiple sources. Best practice is to move update sets from dev to test and then from test to production.
 
+* Plan for when to commit the update set to production. Avoid committing an update set to a production instance during business hours. The instance may perform slower temporarily as the update set applies.
+
+* Make sure update set names are clear. Create a naming convention to coordinate changes from multiple developers and to reference when committing the changes to another instance.
+
+* If update sets are being generated as fixes for problems, consider including the problem ticket in the name (for example, PR10005 - Duplicate Email Issues Fix)
+
+* If more than one update set is needed to address a problem, include a sequence number in the naming convention so that update sets are applied in the order that they were crested (for example, PR1005 - Duplicate Email Issues Fix and PR1005.2 - Duplicate Email Issues Fix)
 
