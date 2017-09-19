@@ -200,3 +200,11 @@ Department - Data
 
 * If more than one update set is needed to address a problem, include a sequence number in the naming convention so that update sets are applied in the order that they were crested (for example, PR1005 - Duplicate Email Issues Fix and PR1005.2 - Duplicate Email Issues Fix)
 
+#### Avoid Common Pitfalss
+
+* Do not delete update set. If an update set is deleted, any updated records may be overwritten in the next update
+* Do not back out the Default update set, This action causes damage to the system.
+* Do not mark an update set as Complete until it is ready to migrate. Once an update set is complete, do not change it back to In Progress. Instead, create another update set for the rest of the changes, and make sure to commit them together in the other that they were created. Naming conventions may help in this case (for example, Performance Enhancements and Performance Enhancements)
+
+* Do not manually merge updates into an update set. Always use the Merge Update Sets Module. This tool compares duplicate files between update sets and selects the newest version.
+ 
