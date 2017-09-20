@@ -250,6 +250,10 @@ Department - Data
 
 
 #### Email Notification Task
+* SNMP - Send
+* POP3 - Received
+
+##### 5 Tasks approach
 * Configure Email Properties
 * Create Events and Business Rules
 * Create Email Notifications 
@@ -257,3 +261,11 @@ Department - Data
 * Create or update ServiceNow Records via Email
 
 #### SMS Notification Task
+Short messaging service (SMS) is the standard protocol used to deliver short text messages to cell phones. 
+
+* Create Events and Business Rules
+* Create Notifications for Users
+* Create a SMS device
+* Subscribe to the Notification
+
+#### This are create in case of email notification are slow or need attention immediately. 
