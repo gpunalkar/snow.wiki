@@ -243,8 +243,9 @@ Department - Data
 * Script / Business Rules / Workflow >> Event Queue >> Script Actions / Email Notification
 
 ###### Note: The most common ways of generating events are by Business Rules and Workflow activities.
+* Events will not deleted, but relevant logs can delete. Schedule Script  
+* Cleanup >> archive or delete permantally
 
 #### Email Notification Flow
-
 
 #### SMS Notification Task
