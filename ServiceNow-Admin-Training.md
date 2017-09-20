@@ -214,3 +214,11 @@ Department - Data
 * Defining Workflow Properties
 * Adding Workflow Activities
 * Publishing Workflow
+
+### Email Motification
+#### Overview
+#### Notification
+#### Events
+#### Events / Notification Flow
+#### Email Notification Flow
+#### SMS Notification Task
