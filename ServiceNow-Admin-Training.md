@@ -250,8 +250,9 @@ Department - Data
 
 
 #### Email Notification Task
-* SNMP - Send
+* SNTP - Send
 * POP3 - Received
+* IMAP 
 
 ##### 5 Tasks approach
 * Configure Email Properties
