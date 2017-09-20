@@ -270,3 +270,23 @@ Short messaging service (SMS) is the standard protocol used to deliver short tex
 * Subscribe to the Notification
 
 #### This are create in case of email notification are slow or need attention immediately. 
+
+### SLA (Service Level Agreement)
+
+* Defines a set of amount for a task to reach a certain condition.
+
+* SLA Definition
+* Task SLA
+* SLA Workflow
+* SLA Automation
+
+##### SLA are defined 3 set of conditions:
+
+* Start conditions
+* Pause conditions
+* Stop conditions
+
+
+
+* OLA (Operation Level Agreement)
+* 
