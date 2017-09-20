@@ -215,10 +215,23 @@ Department - Data
 * Adding Workflow Activities
 * Publishing Workflow
 
-### Email Motification
+### Email Notification
 #### Overview
+* Notifications are important communication tool that keep users informed of events that concern them.
 #### Notification
+* Notifications can be triggered by events in the platform, but unlike business Rules, require no scripting knowledge and can also be created for conditions. 
+
+##### Types of notification
+* Email
+* SMS
+* Meeting Invitation
+
+##### Received by
+* Configured users
+* Voluntary Recipients
+ 
 #### Events
+
 #### Events / Notification Flow
 #### Email Notification Flow
 #### SMS Notification Task
