@@ -242,10 +242,18 @@ Department - Data
 #### Events / Notification Flow
 * Script / Business Rules / Workflow >> Event Queue >> Script Actions / Email Notification
 
+
+
 ###### Note: The most common ways of generating events are by Business Rules and Workflow activities.
 * Events will not deleted, but relevant logs can delete. Schedule Script  
 * Cleanup >> archive or delete permantally
 
-#### Email Notification Flow
+
+#### Email Notification Task
+* Configure Email Properties
+* Create Events and Business Rules
+* Create Email Notifications 
+* Configure Email Addresses and Subscribe to Notifications
+* Create or update ServiceNow Records via Email
 
 #### SMS Notification Task
