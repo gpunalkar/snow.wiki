@@ -231,7 +231,20 @@ Department - Data
 * Voluntary Recipients
  
 #### Events
+* An event is an indication to the ServiceNow processes that something notable had occurred.
+
+###### Events are caused by:
+* User Actions : Logging in, approving a request, renaming an attachment
+* Scripts: Business Rules, Workflows
+
+###### Note: The Event notifications are in the sys_event table.
 
 #### Events / Notification Flow
+* Script / Business Rules / Workflow >> Event Queue >> Script Actions / Email Notification
+
+###### Note: The most common ways of generating events are by Business Rules and Workflow activities.
+
 #### Email Notification Flow
+
+
 #### SMS Notification Task
