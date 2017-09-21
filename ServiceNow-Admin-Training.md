@@ -330,6 +330,18 @@ The GildeSystem (referred by the variable name 'gs' in Business Rules) provides 
 ##### Note: Business rules can make use of scripts to take actions on records in the database. However, there are several other scripting options available on the ServiceNow Platform, such as client scripts and UI Actions.
 
 ##### To configure business rules, you first need 
+
+#### When Business Rules Run
+* Before -
+* Atfer 
+* Async 
+* Diplay 
+
+* insert
+* update
+* delete
+* query
+
 ### Client Scripts
 
 ### Catalog Client to determine when the business rule should run and what action it should take.
