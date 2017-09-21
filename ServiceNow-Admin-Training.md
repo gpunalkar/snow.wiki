@@ -337,6 +337,7 @@ The GildeSystem (referred by the variable name 'gs' in Business Rules) provides 
 * Async 
 * Diplay 
 
+#### Business Rule Database Operation
 * insert
 * update
 * delete
