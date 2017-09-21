@@ -319,10 +319,17 @@ Short messaging service (SMS) is the standard protocol used to deliver short tex
 
 
 ### Glide System
+The GildeSystem (referred by the variable name 'gs' in Business Rules) provides a number of convenient methods to get information about the system, the current logged in user, etc. It turns or Server side are used in Business Rules
+
+* General funcitons
+* Date and Time functions
 
 ### Business Rules
+* A business rule is a server-side script that runs when a record is displayed, inserted, or deleted, or created, or when a table is queried. Use business rules to accomplish tasks like automatically changing values in form fields when certain conditions are met, or to create events for email notifications and script actions.
 
+##### Note: Business rules can make use of scripts to take actions on records in the database. However, there are several other scripting options available on the ServiceNow Platform, such as client scripts and UI Actions.
+
+##### To configure business rules, you first need 
 ### Client Scripts
 
-### Catalog Client 
-
+### Catalog Client to determine when the business rule should run and what action it should take.
