@@ -285,8 +285,6 @@ Short messaging service (SMS) is the standard protocol used to deliver short tex
 * Start conditions
 * Pause conditions
 * Stop conditions
+* Reset conditions
 
 
-
-* OLA (Operation Level Agreement)
-* 
