@@ -299,6 +299,22 @@ Short messaging service (SMS) is the standard protocol used to deliver short tex
 * problem
 * change
 
+#### Table Creations
+* Extends
+* Extensible
+* Application
+* Create Menu
+* Access Control List
+* Application Access (create, update, read, 
+
+##### Table Field
+* Column Label
+* Type
+* Refrence
+* Max Length
+* Default Value
+* Display
+
 ### CMDB
 
 
