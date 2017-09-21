@@ -287,4 +287,26 @@ Short messaging service (SMS) is the standard protocol used to deliver short tex
 * Stop conditions
 * Reset conditions
 
+## SCRIPTING
+
+### Tables (System Dictionary) + Form Layout Design
+* Base Table
+* Child Table
+* Dictionary Override
+
+#### Task
+* incident
+* problem
+* change
+
+### CMDB
+
+
+### Glide System
+
+### Business Rules
+
+### Client Scripts
+
+### Catalog Client 
 
