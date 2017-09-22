@@ -377,4 +377,8 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * Roles
 
 ###### Note: By default, the system provides ACL rules to access the database.
+* Table.Name (All rows & Column)
+* Table.* (all the fields, column level access)
+* Table.Field (specific field level access)
+
 
