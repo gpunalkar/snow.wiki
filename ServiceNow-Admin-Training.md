@@ -343,6 +343,29 @@ The GildeSystem (referred by the variable name 'gs' in Business Rules) provides 
 * delete
 * query
 
-### Client Scripts
+#### Catalog Client to determine when the business rule should run and what action it should take.
 
-### Catalog Client to determine when the business rule should run and what action it should take.
+### Script Include
+* Store JavaScript for execution on the server
+* Each script include defines either an object class or a function
+* Must be called to run
+* Resuable (Write Once Use Many)
+* Only loaded on Request
+* Can be client callable
+
+### UI Policies
+* Mandatory
+* ReadOnly
+* Visble
+
+### UI Actions
+
+* A button on a form
+* A context menu item on a form 
+* A related link in a form
+* A button in the banner on the top of a list
+* A context menu item on a form 
+* A related link at the bottom of a list
+* A menu item for the action choice list at the bottom of a list
+
+
