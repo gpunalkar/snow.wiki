@@ -368,4 +368,13 @@ The GildeSystem (referred by the variable name 'gs' in Business Rules) provides 
 * A related link at the bottom of a list
 * A menu item for the action choice list at the bottom of a list
 
+## ACL
+Security Rules defined and set at the Row Level Access (access to the record) and at the Column Level (access to the field) and is executed when attempting to acc
+
+### ACL rules can be defined in three ways:
+* Conditional Expressions
+* Scripts
+* Roles
+
+###### Note: By default, the system provides ACL rules to access the database.
 
