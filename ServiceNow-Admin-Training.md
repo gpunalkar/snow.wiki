@@ -435,20 +435,37 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * execution plan
 * picture - items 
 
- 
-
 ##### Variables - 
+
 * Display Title
 * Order
-* Layout - 1 Column Wide
-* Variable Set - Shared set of variable
-* Approved by Group - 
-* Approved By - 
-* Categories - 
-* Catalogs - 
-* Catalog UI Policies - 
-* Catalog Client Scripts - 
+* Layout - 1 Column Wide, 2 Column wide, alternating sides, 2 columns 
+* entitlement script used for domain field
+* out of box no domain fields
+* Type
+* Mandatory
+* 
 
+* Questions
+* Annotation
+* Type Specification
+* Default Value
+* Availability
 
+##### Variable Set - Shared set of variable
+* user reference qualifier
+* Default value (javascript: gs.getUser();
+
+##### Approved by Group -
+ 
+##### Approved By -
+ 
+##### Categories - 
+
+##### Catalogs - 
+
+##### Catalog UI Policies - 
+
+##### Catalog Client Scripts - 
 
 #### Record Producer?
