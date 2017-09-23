@@ -453,6 +453,7 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * Availability
 
 ##### Variable Set - Shared set of variable
+
 * user reference qualifier
 * Default value (javascript: gs.getUser();
 
@@ -467,5 +468,8 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 ##### Catalog UI Policies - 
 
 ##### Catalog Client Scripts - 
+
+* items
+* variable set
 
 #### Record Producer?
