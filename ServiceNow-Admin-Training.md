@@ -425,6 +425,6 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 #### Three Separate Records
 * Service Request (sc_req)
 * Service Item    (sc_req_items)
-* Request Task    (sc_req_task)
+* Request Task    (sc_task)
 
 #### Record Producer?
