@@ -427,4 +427,28 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * Service Item    (sc_req_items)
 * Request Task    (sc_task)
 
+
+#### Maintain Items >> Catalog Item
+* catalog 
+* category
+* workflow
+* execution plan
+* picture - items 
+
+ 
+
+##### Variables - 
+* Display Title
+* Order
+* Layout - 1 Column Wide
+* Variable Set - Shared set of variable
+* Approved by Group - 
+* Approved By - 
+* Categories - 
+* Catalogs - 
+* Catalog UI Policies - 
+* Catalog Client Scripts - 
+
+
+
 #### Record Producer?
