@@ -392,4 +392,37 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * Evaluate permissions of matching
   
 ## Service Request Management
+### Benifits SRM Implementation
+* Provides a catalogue of services to all IT users.
+* User-friendly interface for requesting and tracking requests.
+* Capability to pre-configure system driven apporvals
+* Automated routing of requests to the support teams and elimination of wrong priortization and catgorization by support teams.
+* Reduction in cycletime for SR completation
 
+### Related Types
+* incident task
+* process of flow
+* workflow
+
+#### Service Request Workflow
+* Customer
+* Service Management System
+* Workflow
+* New request confirmation Email to Customer
+* New Service Request item
+* Approval Required?
+* Authorization Request Emailed to Approves
+* Approval Deny or Customer Portal
+* Approved
+* New Calatlog Task
+* Close Catalog Task
+
+#### Types of Service Requests
+* Simple
+* Complex
+* Composite
+
+#### Three Separate Records
+* Service Request (sc_req)
+* Service Item    (sc_req_items)
+* Request Task    (sc_req_task)
