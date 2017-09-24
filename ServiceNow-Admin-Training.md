@@ -408,12 +408,12 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * Evaluate permissions of matching
   
 ## Service Request Management
-### Benifits SRM Implementation
+### Benefits SRM Implementation
 * Provides a catalogue of services to all IT users.
 * User-friendly interface for requesting and tracking requests.
-* Capability to pre-configure system driven apporvals
-* Automated routing of requests to the support teams and elimination of wrong priortization and catgorization by support teams.
-* Reduction in cycletime for SR completation
+* Capability to ore-configure system driven approvals
+* Automated routing of requests to the support teams and elimination of wrong prioritization and categorization by support teams.
+* Reduction in cycle time for SR complication
 
 ### Related Types
 * incident task
@@ -460,7 +460,6 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * out of box no domain fields
 * Type
 * Mandatory
-* 
 
 * Questions
 * Annotation
