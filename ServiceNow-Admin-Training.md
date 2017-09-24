@@ -391,6 +391,15 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * Table.* (all the fields, column level access)
 * Table.field (specific field level access)
 
+##### Field ACL
+* table.field
+* parent.field
+* *.field
+* table.*
+* parent.* 
+* *.*
+
+
 ### ACL Flow
 
 * Start
