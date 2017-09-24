@@ -538,5 +538,11 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * Define Transform map 
 * Create a Schedule 
 
-
+#### Advanced Options:
+* connection timeout - seconds
+* Read timeout - seconds
+* Lister - 
+* listen interval - mintue
+* paging - lezzy loading
+* SSL - 
 
