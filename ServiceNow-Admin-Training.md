@@ -397,7 +397,7 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * *.field
 * table.*
 * parent.* 
-* *.*
+* "*.*"
 
 
 ### ACL Flow
