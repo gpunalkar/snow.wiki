@@ -215,6 +215,13 @@ Department - Data
 * Adding Workflow Activities
 * Publishing Workflow
 
+#### Workflow Roles
+* Activity Creator
+* Webservice
+* Workflow Admin
+* publish
+* workflow_admin
+
 ### Email Notification
 #### Overview
 * Notifications are important communication tool that keep users informed of events that concern them.
