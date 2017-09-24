@@ -487,4 +487,37 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * items
 * variable set
 
+
+
 #### Record Producer?
+
+## LDAP
+
+
+* DC - Domain Control
+* OU - Organization Unit (users)
+* DN - 
+* RDN - Related 
+* LDN - Login Distinct Name 
+* CN - Common Name
+* UPN - User Profile Name (Unique ID)
+* Source - Store in the ServiceNow
+
+### Active Directory & LDAP
+
+* Active Directory is server (load balancing)
+* LDAP is protocol to access the Active Directory
+
+#### Path
+* CN = Gaurav, OU = users, DC = IT
+
+### Two aspects to the integration
+* Data Population
+* Authentication
+
+### The LDAP integration requires:
+* An LDAP v3 compliant directory services server
+* Allows inbound network access (enable SNOW IP and ports) through the firewall of customer network
+* The external IP address or fully-qualified domain name of the LDAP server
+* A read-only LDAP account for Secure connection between Service Now and LDAP Server’s over internet
+* A PKI SSL certificate is required, to secure communication 
