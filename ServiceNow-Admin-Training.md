@@ -521,3 +521,22 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * The external IP address or fully-qualified domain name of the LDAP server
 * A read-only LDAP account for Secure connection between Service Now and LDAP Server’s over internet
 * A PKI SSL certificate is required, to secure communication 
+
+#### Ports
+* 389
+* 636 (with s)
+* tcp layer needs to open
+* SSL certificate Type(x.509) - Format (.DER or .PEM) 
+* Mid server integration with discovery -tommorow
+
+#### There are 7 major steps to complete LDAP Integration:
+* Load X.509 Certificate for SSL
+* Create Server 
+* LDAP Configuration 
+* OU Definitions 
+* Define Data source 
+* Define Transform map 
+* Create a Schedule 
+
+
+
