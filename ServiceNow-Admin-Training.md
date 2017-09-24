@@ -278,10 +278,10 @@ Short messaging service (SMS) is the standard protocol used to deliver short tex
 
 #### This are create in case of email notification are slow or need attention immediately. 
 
-### SLA (Service Level Agreement)
+### SLA (Service Level Agreement
 
+#### SLA Defination
 * Defines a set of amount for a task to reach a certain condition.
-
 * SLA Definition
 * Task SLA
 * SLA Workflow
