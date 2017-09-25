@@ -566,6 +566,11 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * SSH - 
 
 ### Single Sign On
+* External Authentication, also referred to as SSO(Single Sing-on), is a method of access control that enables a user to login in once and gain access to the resources of multiple software systems without being prompted to log in again.
+
+###### Note: Enable external authentication' property needs to be enabled for Single Sing-on.
+
+
 
 ### Web Services
 
