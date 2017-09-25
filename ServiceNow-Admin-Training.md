@@ -592,3 +592,4 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 
 
 ### Inbound Email Action
+* Inbound email actions enable an administrator to define the actions ServiceNow takes when receiving email. Inbound email actions are similar to business rules, using both conditions and scripts. 
