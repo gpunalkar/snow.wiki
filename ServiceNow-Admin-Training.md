@@ -568,8 +568,27 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 ### Single Sign On
 * External Authentication, also referred to as SSO(Single Sing-on), is a method of access control that enables a user to login in once and gain access to the resources of multiple software systems without being prompted to log in again.
 
-###### Note: Enable external authentication' property needs to be enabled for Single Sing-on.
-
+###### Note: 
+* Enable external authentication' property needs to be enabled for Single Sing-on.
+* Administrator may need to bypass external authentication when testing an SSO integration. Administrators can use the following URL to bypass external authentication and log in with a local ServiceNow user (side_door.do)
+ 
 ### Web Services
+* A Web Service is an HTTP-based communication method that lets diverse applications exchange information and talk to each other.
+* Inbound Web Service
+* Outbound Web Service
+* Publisher of Web Services (Provider/Producing)
+* Consumer of Web Services (Consuming)
+
+#### Web Service Components
+* SOAP - Simple Object Access Protocol
+* XML - Extensible Markup Language
+* WSDL - Web Services Description Language
+* HTTP - Hyper text Transfer Protocol
+
+#### Web Services Methods
+* Direct
+* Mapped
+* Scripted
+
 
 ### Inbound Email Action
