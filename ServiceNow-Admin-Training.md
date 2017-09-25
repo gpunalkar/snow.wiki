@@ -548,9 +548,25 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 
 ## Integration
 
+### Discovery
+* Discovery is contains the all the CI Server. 
+* Probe - probing for information
+* Sensor - execute the information
+
+#### Components of Discovery
+* CMDB
+* Firewall
+* MID Server
+* Proxy Server
+
+#### List of Protocols which enbl
+* WMI - Windows Server
+* SNMP - 
+* TCP - 
+* SSH - 
+
 ### Single Sign On
 
 ### Web Services
 
 ### Inbound Email Action
-
