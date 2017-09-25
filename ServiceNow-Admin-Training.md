@@ -570,8 +570,6 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 
 ###### Note: Enable external authentication' property needs to be enabled for Single Sing-on.
 
-
-
 ### Web Services
 
 ### Inbound Email Action
