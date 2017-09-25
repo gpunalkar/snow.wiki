@@ -625,5 +625,16 @@ Security Rules defined and set at the Row Level Access (access to the record) an
 * PNG
 * CSV
 
+## Performance & Tuning
 
+### Network
+* Monitor Ping Times (150 ms)
+* Running a Trace route (tracert instance.service-now.com)
 
+### Application Server
+* Monitor Response Times
+* Track System Trasaction Logs (System Logs >> Transactions)
+
+### Browser
+* Compressing Data
+* Caching items from Secure Websites
