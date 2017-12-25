@@ -974,3 +974,62 @@ stats.do
 * assigned_to
 * Assigned_group
 
+#### 319 Workflow editor and Service catalog differs in approval methodology.
+* True
+
+#### 320 KB articles are referred in which modules.
+* News (service catalog, incident, request)
+
+#### 321 DB name for custom table
+* u_tbl (a_table, u_table, a_tbl)
+
+##### 322 How you will define a workflow?
+* Define Workflow Properties, Define Workflow activities,Publish it
+
+#### 323 In a Knowledge base, articles are grouped to categories.
+* Knowledge Base
+
+#### 324 what does g_form_showErrorBox(field_name, "Hello World") will do.
+* it will put "Hello World" in an error message below the specific field.
+
+#### 325 What is important factor to remember when a user is creating catalog variable.
+* Catalog Variables are global by default,
+
+#### 326 An ACL Rule only grants a user access to an object if user meets all the permissions required by the matching ACL rules. Choose the order of evaluation of ACLS.
+* the condition must evaluate the to true.
+* the script must evaluate to true or return an answer variable with the value of true.
+* The user must have one of the roles in the required roles list.
+* the other matching ACL rules for the object type must evaluate to true.
+
+#### 327 What controls enable admins to set mandatory and read only states for fields and can be used to enforce data consistency across applications.
+* Data Policy
+
+#### 328 CI is both
+* Tangible & intangible
+
+#### 329 Which of the following is possible via an inbound action?
+* Sends an email notification
+
+#### 330 In which of the following requirements we cannot write scheduled jobs
+* For form validation at client side every day.
+
+#### 331 If workflow is not published only checked out will it be captured in update set?
+* False
+
+#### 332 Name the SLA scheduled jobs:
+SLA breached
+
+#### 333 Which of the following gets automatically captured in an update set
+* Table, forms, data
+
+#### 334 Which among the following is true regarding ACLs?
+* If there are row and field ACLs, user has to satisfy both to have access to field
+
+#### 335 What is the purpose of service calalog workflow?
+* to create workflows to drive request fulfillment. Workflows can generate and assign approvals,generate and assign tasks, or run scripts and sub flows.
+
+#### 336 Filter are defined with following attributes in Service Now
+* Field name, operator and values
+
+
+
