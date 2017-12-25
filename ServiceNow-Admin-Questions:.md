@@ -1044,10 +1044,10 @@ SLA breached
 * Long String
 
 ##### in which table user to group mapping is stored?
-* sys_grp
+* sys_user_grmember
 
 #### 341 Can a user open an incident by email if so what is utilized?
-* Outbound Email Action
+* inbound Email Action
 
 #### 342 Sys_id is a unique identifier for each record in a table
 * True
@@ -1056,7 +1056,7 @@ SLA breached
 * Number Maintenance Table
 
 #### 344 data inconsistency correction is done from automated
-* Plugin & Configurations
+* Plugin
 
 #### 345 ACL applies on
 * Fields & Tables - Both
@@ -1077,13 +1077,13 @@ SLA breached
 * table & table field in table.
 
 #### 351 What do you edit / create a workflow?
-* Grphical Workflow editor
+* Graphical Workflow editor
 
 #### 352 If prefix of incident needs to changed, where should refer?
-* both >> 1. System Defination >> Number Maintenance 2. Right click on on Incident Number > Personalise Dictionary
+* System Definition >> Number Maintenance
 
 #### 353 Shortcut to approve a Service Request?
-* Email?
+* My Request
 
 #### 354 what application is available to all users?
 * Self-Service
@@ -1100,10 +1100,12 @@ SLA breached
 * Publishing
 
 #### 358 If the system administrator wants to modify the homepage, which of the following links on the page indicates that this can be done.
-* Add context , Change layout, make Gauge
+* Change layout
 
 #### 359 what are the workflow stages?
 * Waiting for Approval
+* Fullfillment
+* delivery
 * completed
 
 #### 360 Which setting allows the user to view knowledge articles without logging in?
@@ -1117,11 +1119,12 @@ SLA breached
 * Insert: create a new record & redirects to list view.
 
 #### 363 How do you change the color of instnace
-* None
+* Using navigation menu under content Management
+
 
 #### 364 Jelly scripting used in which of the following ???
 * UI Macros 
-* UI Policy
+* Content Management System
  
 #### 365 Catalog variables can be arranged on a catalog item by setting the appropriate value of field order?
 * true
@@ -1133,4 +1136,11 @@ SLA breached
 * true
 
 ### 368 For an incident form when saved
-* A additional comments get copied to work notes
+* work notes get copied to activity log
+
+#### 369 Which one on homepage will access knowledge
+* Catalog Item
+
+#### 370 What doed 'installation exit' represnts?
+* It contains details for how user will  be redirected once he is logged out from the instance.
+
