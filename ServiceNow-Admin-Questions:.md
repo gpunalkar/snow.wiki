@@ -1014,7 +1014,7 @@ stats.do
 * For form validation at client side every day.
 
 #### 331 If workflow is not published only checked out will it be captured in update set?
-* False
+* False - No, only published workflows are captured in update sets.
 
 #### 332 Name the SLA scheduled jobs:
 SLA breached
@@ -1031,5 +1031,106 @@ SLA breached
 #### 336 Filter are defined with following attributes in Service Now
 * Field name, operator and values
 
+#### 337 What does "coalesce" field do?
+* Coalesing on a field (or set of fields)  means the field will be used as an unique key.
 
+### 338 Client scripts runs at client side onLoad, onChange and onSubmit of the form. BR runs at the server side before/after record is inserted, updated or deleted.
+* True 
 
+#### 339 What does RITM stands for
+* Request Item
+
+#### 340 Which is the following is not a valid (for inciden table)
+* Long String
+
+##### in which table user to group mapping is stored?
+* sys_grp
+
+#### 341 Can a user open an incident by email if so what is utilized?
+* Outbound Email Action
+
+#### 342 Sys_id is a unique identifier for each record in a table
+* True
+ 
+##### 343 If prefix of incident needs to be changed, which table should it refer?
+* Number Maintenance Table
+
+#### 344 data inconsistency correction is done from automated
+* Plugin & Configurations
+
+#### 345 ACL applies on
+* Fields & Tables - Both
+
+#### 346 Which is the parent table for INC, CHG, PRB?
+* Task
+
+#### 347 Workflow version captured in wf_workflow_vesrion?
+* True
+
+#### 348 What does order guide refer in service Catalog
+* Bundled Request
+
+#### 349 SLA, OLA and UC are configured in which module?
+* SLM
+
+#### 350 ACL is applied on
+* table & table field in table.
+
+#### 351 What do you edit / create a workflow?
+* Grphical Workflow editor
+
+#### 352 If prefix of incident needs to changed, where should refer?
+* both >> 1. System Defination >> Number Maintenance 2. Right click on on Incident Number > Personalise Dictionary
+
+#### 353 Shortcut to approve a Service Request?
+* Email?
+
+#### 354 what application is available to all users?
+* Self-Service
+
+#### 355 What should be enabled to make KB article accessible to everyone?
+* It should be made public
+
+#### 356 Moving an entry from selected to available slush bucket removes it from the form?
+* ture
+
+#### 357 Knowledge process consists of
+* Document creation 
+*  Approval & and review from SMEs
+* Publishing
+
+#### 358 If the system administrator wants to modify the homepage, which of the following links on the page indicates that this can be done.
+* Add context , Change layout, make Gauge
+
+#### 359 what are the workflow stages?
+* Waiting for Approval
+* completed
+
+#### 360 Which setting allows the user to view knowledge articles without logging in?
+* ESS role
+
+#### 361 What steps will u take load data from spreadsheet?
+* Load data, create transform map, transform
+
+#### 362 What is difference between Save & Insert action to form?
+* Save: saves the record & stays on form
+* Insert: create a new record & redirects to list view.
+
+#### 363 How do you change the color of instnace
+* None
+
+#### 364 Jelly scripting used in which of the following ???
+* UI Macros 
+* UI Policy
+ 
+#### 365 Catalog variables can be arranged on a catalog item by setting the appropriate value of field order?
+* true
+
+####  366 If the home page loading time of a "home page needs to be improve what action(s) should be done?
+* Reduce the number of gauges in the Home page
+
+#### 367 Retroactive start when activated Sets start to equal when the ticket was created
+* true
+
+### 368 For an incident form when saved
+* A additional comments get copied to work notes
