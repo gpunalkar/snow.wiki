@@ -1287,25 +1287,28 @@ d)	Personalize_admin
 a)	Catalog Items are building blocks of service catalog
 38)	Service now recommends having multiple changes in a update set
 True or False
-39)	Which of the following is correct in regards to ACL
+
+##### Which of the following is correct in regards to ACL
 a)	If row and field both has rules assigned, then both should evaluate to true.
-40)	What is order in which ACL checks rules
+
+#### What is order in which ACL checks rules
 a)	Table, Parent table, any table(wildcard)
 b)	Any table(wild card), parent table, table
 c)	Any table(wild card), table, parent table
 d)	Parent table, table, any table (wildcard).
-41)	One question on SLA definition : answer was option with [contract_sla] table
-42)	Which module gives you data structure of tables
-a)	Table & Columns
-b)	Tables and fields
-c)	Some option.
-43)	Any logged in user can create a Import set ant transform map
-True or false
-44)	Which of the Following data type can be imported to srvicenow using Importset
-a)	SOAP, REST, XML
-b)	XML, CSV, EXCEL
-c)	XML, SOAP, CSS
-d)	CSS, EXCEL,SOAP
+
+#### One question on SLA definition : answer was option with [contract_sla] table
+* f
+##### Which module gives you data structure of tables
+*	Table & Columns
+
+#### Any logged in user can create a Import set ant transform map
+False
+
+####	Which of the Following data type can be imported to srvicenow using Importset
+
+* XML, CSV, EXCEL
+
 45)	What are displayed in the related lists
 a)	Related fields
 b)	Linked records
