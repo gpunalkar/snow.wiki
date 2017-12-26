@@ -1179,3 +1179,139 @@ SLA breached
 * Email
 
 #### 382 
+1)	Which is the table for group : sys_user_group
+2)	Which of the following can be used to contact other users : connect chat
+3)	Which are the two base tables of cmdb : cmdb_ci and cmdb_rel_ci
+4)	If you extend a table[cmdb_ci_hardware] you  need to create relationship for new table ? 
+True of False
+5)	What is the search engine used by ServiceNow : zing
+6)	When you will clone the instance stack : (select multiple answers)
+a)	After application Upgrade
+b)	Before Testing 
+c)	After testing
+d)	After a comprehensive and long development phase
+e)	Before application upgrade
+7)	If task table is extended  by multiple tables. Then a task can reference configuration items
+True or False
+8)	What is recommended by ServiceNow regarding Update set.
+Correct option:  Never use default update set for development and movement to other instances.
+9)	Select correct options regarding CMDB(select Multiple)
+1)	Relationship
+2)	User Permissions
+3)	Service Processes
+4)	Table and Columns
+5)	Database
+10)	When a table is extended by other tables and does not extend any table it is called 
+a)	Base table
+b)	Core table
+11)	What are base tables in system called
+a)	Core table
+b)	Base table
+12)	When you change settings from Banner, changes are applied to all users?
+True or False
+13)	What is the use of Filter Navigator in Application Navigation ?
+a)	To quickly search applications and modules
+b)	To add collapsible menu
+c)	To Sort the application base on most used
+14)	Views are changes made only to lists to decide the field  layout 
+True or false
+15)	What are the options available in user dropdown menu on banner(Select Multiple)
+a)	Impersonate User
+b)	Service Catalog
+c)	Elevate Role
+d)	Notifications
+e)	Logout
+16)	What is true regarding configure and personalize
+a)	Configuration will change for all users while personalization will change for one user
+b)	Configuration will change for only one user while personalization will change for all users.
+17)	What is parent table of Incident,Problem and Change : task
+18)	What is true regarding merged update set when 2 update sets contains changes for same object :
+a)	Only retains the latest changes made to an object .
+b)	Retails all the changes 
+c)	Retails first change made to an object
+19)	What is dictionary override 
+Some unrelated option but correct one is : It is used to override field in child table
+20)	What is use if Connect chat
+21)	Connect Presence ?
+22)	A single Knowledge article can be assigned to multiple categories ?
+True or False
+23)	____ is used to edit records in list without opening form
+a)	List editor
+b)	Form editor
+24)	Using which Module in Service Catalog an admin can add/ update catalog items
+Maintain Items
+25)	What is difference between Event Log and Event Registry
+26)	Which of the following is correct regarding client transaction  logs 
+a)	It gives logs about the mobile and tab something
+b)	It give details about client location and database location
+c)	It gives the response time of client transactions
+d)	It give number of transaction for a particular customer
+27)	What is true regarding Service Catalog workflow
+a)	Although the workflow cannot send notification it can be used to process complex …
+b)	It consists of three basic components : Activities,tasks & Approvals
+c)	It consists of three basic components : Activities,tasks &  notifications
+d)	It is  a step by step process to execute complex process which sends notification to users and groups
+28)	What is matric report in regards to seervicenow homepage
+a)	It is a gauge on homepage which gives real-time data
+b)	It is a time measurement report which gives effectiviness on handling workflow and SLA’s
+c)	It is a comperative report which gives effectiviness on handling workflow and SLA’s
+d)	It is a report which give effectiveness in handling ITIL processes
+
+29)	Admin user can manage notification subscriptions from banner setting menu
+True or false
+30)	Where is the global search located in servicenow
+a)	Banner
+b)	Content Page
+c)	Application Navigator
+d)	Content List
+31)	What is true regarding  UI Actions
+a)	It can always run at server side
+b)	Conditions decide if the UI action will be visible 
+c)	It does not contain scripts or cannot be scripted
+32)	Data policy is used for 
+a)	Data consistency
+b)	Data security
+c)	Application specific
+33)	Graphic workflow editor is used
+a)	To provide development area for workflow
+34)	If different context version of workflow can exist at the same time, can different version be running?
+True or False
+35)	What is true regarding roles in service now
+a)	Roles may contain other roles, once you assign a role other roles will also be inherited
+36)	Apart from admin what role is required to personalize ui page
+a)	Ui_personalize
+b)	Ui_page_admin
+c)	Ui_admin
+d)	Personalize_admin
+37)	What is true Regarding Service catalog
+a)	Catalog Items are building blocks of service catalog
+38)	Service now recommends having multiple changes in a update set
+True or False
+39)	Which of the following is correct in regards to ACL
+a)	If row and field both has rules assigned, then both should evaluate to true.
+40)	What is order in which ACL checks rules
+a)	Table, Parent table, any table(wildcard)
+b)	Any table(wild card), parent table, table
+c)	Any table(wild card), table, parent table
+d)	Parent table, table, any table (wildcard).
+41)	One question on SLA definition : answer was option with [contract_sla] table
+42)	Which module gives you data structure of tables
+a)	Table & Columns
+b)	Tables and fields
+c)	Some option.
+43)	Any logged in user can create a Import set ant transform map
+True or false
+44)	Which of the Following data type can be imported to srvicenow using Importset
+a)	SOAP, REST, XML
+b)	XML, CSV, EXCEL
+c)	XML, SOAP, CSS
+d)	CSS, EXCEL,SOAP
+45)	What are displayed in the related lists
+a)	Related fields
+b)	Linked records
+c)	Variables
+d)	Field references
+46)	
+
+
+
