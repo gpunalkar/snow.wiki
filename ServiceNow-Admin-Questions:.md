@@ -1144,3 +1144,38 @@ SLA breached
 #### 370 What doed 'installation exit' represnts?
 * It contains details for how user will  be redirected once he is logged out from the instance.
 
+#### 371 If the requirement is to send an email as soon as new incident record gets created. What needs to be done as per the developer point of view?
+* write a business Rule after insert on 'incident' table.
+
+#### 372 Which are the following available in Service Catalog
+* ALL - Record Producer, Catalog Variable, Order Guides
+
+#### 373 As an end user, which modules of service catalog do you see?
+* My Requests
+* Requested Items
+
+#### 374 If a developer opens up a exciting Client Script for code reference and the user already had selected the desire update set but he doesn't want it to be captured in update set. What will you suggest.
+
+#### 375 SLA include actions that can be triggered when during the lifrcycle
+* anytime
+
+#### 376 Session is an Elevated Privieges
+* Session
+
+#### 377 How will you approve a catalog request
+* Right click request record in request list and click approve
+
+#### 378 In BSM map, the CI against which the map is displayed is shown
+* In middle of the map, showing both upstream and downstream CIs.
+
+#### 379 Contextual Security - Question on hierarchy 
+* Generic to specific
+
+#### 380 Scheduled jobs can be captured in Update Sets
+* True
+
+#### 381 Shortcut to approve a Service Request
+* My request
+* Email
+
+#### 382 
