@@ -5,13 +5,13 @@
 ### Prerequisites
 
 * Servicenow
-  Admin experince
+  * Admin experince
 * Database Concepts
-  Tables, fields, records, etc..
+  * Tables, fields, records, etc..
 * HTTP
-  How web apps work
+  * How web apps work
 * JavaScript
-   Object-oriented programming
+   * Object-oriented programming
 
 
 
