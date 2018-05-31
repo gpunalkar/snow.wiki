@@ -1,5 +1,7 @@
 # ServiceNow Developer Training
 
+***
+
 ## Course Introduction
 
 ### Prerequisites
