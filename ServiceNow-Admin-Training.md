@@ -1,4 +1,4 @@
-# Welcome to the atosSNOW wiki!
+# Welcome to the SNOW wiki!
 
 ## Overview
 
