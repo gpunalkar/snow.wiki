@@ -33,15 +33,19 @@
 * Datacenter physical Sercurity
 * VPM tunneling
 ##### Version of ServiceNow
-* Asprin
-* Berlin
-* Calberry
-* Dublin
-* Eureka
-* Fuji
-* Helsenki
-* Instanbul
-* Jakarta
+* Aspen- Dec. 1st 2011
+* Berlin- 2nd July 2012
+* Calgary-28th Feb. 2013
+* Dublin-22nd October 2013
+* Eureka-6th May 2014
+* Fuji-3rd March 2015
+* Geneva-10 Dec. 2015
+* Helsinki-2nd May 2016
+* Istanbul-12th Jan.2017
+* Jakarta -17th July 2017
+* Kingston
+* London
+* Melbourne
 
 ### Tables & Columns
 
