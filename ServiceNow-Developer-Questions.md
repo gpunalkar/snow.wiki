@@ -1,4 +1,4 @@
-* ServiceNow Developer Questions?
+# ServiceNow Developer Questions?
 
 1. Are searches in lists case sensitive?
 * Searches in lists are not case sensitive 
