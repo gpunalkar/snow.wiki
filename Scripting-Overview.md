@@ -1,4 +1,4 @@
-#ServiceNow Scripting Resource
+## ServiceNow Scripting Resource
 * Community
 * Developer Documentation
 * Product Documentation
