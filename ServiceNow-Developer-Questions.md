@@ -19,3 +19,12 @@
 * **Application Menu:** The application menu was created by the Add module to menu and the New menu name options.
 * **Module:** Created by the Create module option.
 * **Mobile Module:** Created by the Create mobile module option.
+
+**6. Why did you use an existing record when testing the Advanced view instead of creating a new record? If you aren't sure, scroll to the Answers section at the bottom of this page.**
+* Change the view back to the Default view.
+* Workaround for table dialog: If there are no tables in the tables dialog, follow these steps to proceed:
+* Click the Create button in the tables dialog.
+* In Form Designer, open the Select a table choice list and select the Innovate table. 
+
+**7.  Can you tell the difference on the form between Sections with titles and sections without titles?**
+* Sections with titles display the section name on a form. The Innovate form only has one section with a title. If there were two or more sections with titles, the default behavior would be for each titled section to have its own tab. Sections without titles do not appear in separate tabs.
