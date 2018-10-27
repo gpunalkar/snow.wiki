@@ -12,7 +12,7 @@
 **4. Why are there fields in the Columns section?**
 * All ServiceNow tables have a default set of fields.
 
-**5.**In this Exercise, you created a table. Why were the additional application files created?****
+**5. **In this Exercise, you created a table. Why were the additional application files created?****
 * The configuration used to create the Innovate table automatically created the additional application files.
 * **Role:** the role was created by the Controls section, User role field.
 * **Access Controls:** All scoped application tables create Access Controls. Notice that the Controls section, Create access controls option is selected and is not editable.
