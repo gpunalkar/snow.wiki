@@ -28,3 +28,6 @@
 
 **7.  Can you tell the difference on the form between Sections with titles and sections without titles?**
 * Sections with titles display the section name on a form. The Innovate form only has one section with a title. If there were two or more sections with titles, the default behavior would be for each titled section to have its own tab. Sections without titles do not appear in separate tabs.
+
+**8. Why did you use an existing record when testing the Advanced view instead of creating a new record?**
+* The view cannot be changed for unsaved records. To test a view with a new record, you must first populate all mandatory record fields and save the record. It is faster to test views using an existing record.
