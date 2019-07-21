@@ -1,6 +1,8 @@
 # Core Configuration
 ## Configure Navigation, Search and UI Options
 ## Manage Lists, Filters, and Forms
+* Context Menu
+* 
 ## Home Page
 ## Delegates
 ## ##Activate Plugins
@@ -9,5 +11,4 @@
 * Client - Browser
 * Middle - Contrlller
 * Server - Backend
-
 ### 
