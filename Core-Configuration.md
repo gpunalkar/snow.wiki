@@ -15,7 +15,9 @@
 ## Manage Lists, Filters, and Forms
 * Context Menu
 * 
-## Home Page
+## Home Page & Dashoard
+
+
 ## Delegates
 ## ##Activate Plugins
 
@@ -24,6 +26,9 @@
 * Middle - Contrlller
 * Server - Backend
 ### 
+
+* Releted links
+* Related list
 
 
 
