@@ -9,3 +9,17 @@
 
 ![PPM Moudle](C:\Users\ganesh.265774\Desktop\PPM\2.png)
 
+##  Project Portfolio Suite
+* Project Management - A suite a modules used to manage portfolio, programs and projects.
+* Demand Management - An applicaiton used for gathering and accessing ideas and promoting accepted ideas to stategic and operational demands
+* Agile Management - An application user for managing the software devlopement and release process.
+* Resource Management - An application that enable resource requests to create resource plans and request resources.
+* Test Management - An application that provides tools for software testing
+* Program Management - A section in the project application that tracks execution, Project KPI's, milestones, spending and resource utilization of projects/demands.
+Timecard - An application used to submit and approve time worked against a project, project task, or another type of task.
+Portfolios Management - A Section of the project application that achieves governance over projects demands and programs.
+## Financial Management - An application that determines code requirement for  demands and projects. Track actual amounts spend compare to approved budgets.
+* Budgeting
+* Forcasting
+* Cost Planning & Tracking
+
