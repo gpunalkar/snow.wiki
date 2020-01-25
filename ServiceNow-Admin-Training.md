@@ -45,7 +45,9 @@
 * Jakarta -17th July 2017
 * Kingston
 * London
-* Melbourne
+* Madrid
+* New York
+* Orlando
 
 ### Tables & Columns
 
