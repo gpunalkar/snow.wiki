@@ -1,5 +1,5 @@
-* When to send
-* Whom to Sent
+1. When to send
+2.  Whom to Sent
 * user
 * assigned to
 * Subscribable
@@ -10,7 +10,20 @@
 * CC notifications
 * Meeting invitations
 * Send recent creator
-* What to send
+3.  What it will contain
+* content - HTML, PLAIN TEXT, BOTH
+* Importance - 
+* include attachments
+* omit watermark
+* Push Message only
+* Push Messages
+* Email Template
+* Subject
+* Message  HTML
+* SMS alternate
+
+
+
 
 
 
