@@ -23,17 +23,18 @@
 * SMS alternate
 
 
-
-
-
-
-
-
 Send When
 Weight - lower value have a higher priority 
-
 Event is fired
-
 Triggered
 
+# inbound Email Actions
+1. Types
+* New - insert
+* Reply - update
+* Forward - insert
+
+2. Stop Processing
+* true - will skip the other email actions
+* false - Will check the all email actions
 
